@@ -1,5 +1,7 @@
 -se créer un compte github et de l'activer (vrai nom, email personnel)
 
+- follow le compte jeanlewebdev
+
 -cloner ce projet la
 
 -sur github.com, créer votre propre projet, vierge, hello-world
